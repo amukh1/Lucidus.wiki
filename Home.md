@@ -1,6 +1,6 @@
 Welcome to the Lucidus wiki!
 
-## To install and set up the library, run:
+## Installation
 
 From Github:
 
@@ -19,7 +19,7 @@ From APT:
 $ sudo apt install luci
 ```
 
-## There is also a vscode extension:
+## VSCODE Extention:
 **[Extension Link](https://marketplace.visualstudio.com/items?itemName=amukh1.lucidus)**
 
 **Or  just search up "Lucidus" in the extensions section**
