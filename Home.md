@@ -19,7 +19,7 @@ From APT:
 $ sudo apt install luci
 ```
 
-## VSCODE Extention:
+## VSCODE Extention
 **[Extension Link](https://marketplace.visualstudio.com/items?itemName=amukh1.lucidus)**
 
 **Or  just search up "Lucidus" in the extensions section**
