@@ -2,7 +2,7 @@
 
 Declaring a function:
 ```c
-dec name([param]:[type], [param]:[type],[...]) -> [type]; // First Parameter, type of first parameter, second parameter, type of second parameter, etc, return type
+dec [name]([param]:[type], [param]:[type],[...]) -> [type]; // First Parameter, type of first parameter, second parameter, type of second parameter, etc, return type
 ```
 For variable length declarations use ``...``:
 ```c
@@ -15,7 +15,7 @@ int printf(char* fmt, ...);
 
 Defining a function:
 ```c
-def name([param]:[type], [param]:[type],[...]) -> [type] {
+def [name]([param]:[type], [param]:[type],[...]) -> [type] {
 [statement]
 [...]
 }
@@ -35,7 +35,7 @@ int main() {
 
 Calling a function:
 ```c
-name([param]:[type], [param]:[type],[...])
+[name]([param]:[type], [param]:[type],[...])
 ```
 Ex.
 ```c
@@ -46,3 +46,21 @@ In C:
 printf("The quick brown %s jumped over the lazy %s %d times", "fox", "dog", 16);
 ```
 (Notice they are the same)
+
+## Types
+The 5 primitive types are ``int``, ``char``, ``bool``, ``float``, and ``void``.
+User defined types are ``structs``.
+```c
+struct [name] {
+   [member]:[type],
+   [...]
+};
+```
+Ex.
+```c
+struct Car {
+   brand: char*,
+   cost: int,
+   miles: float
+};
+```
