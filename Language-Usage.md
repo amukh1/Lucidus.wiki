@@ -1,1 +1,11 @@
-Language Usage
+## Functions
+
+Declaring a function:
+```c
+dec name([param]:[type], [param]:[type],[...]) -> [type]; // First Parameter, type of first parameter, second parameter, type of second parameter, etc, return type
+```
+For variable length declarations use ``...``:
+```c
+dec printf(fmt:char*, ...) -> int;
+```
+
