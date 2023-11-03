@@ -24,3 +24,24 @@ $ sudo apt install luci
 
 **Or  just search up "Lucidus" in the extensions section**
 
+## Basic Usage
+
+Lets make hello world!
+
+First make a file named ``index.luci``:
+```c
+dec printf(fmt:char*, ...) -> int;
+```
+
+This block is declaring the printf function. it takes a static parameter "fmt" for format with type ``char*``, and returns an ``int``.
+During compilation, the c standard libraries are linked with your code so the definition of printf is provided.
+
+```c
+dec main() -> int;
+def main() -> int {
+    
+}```
+
+As you can see a big difference here over other common languages is that you **declare before you define** functions.
+
+
