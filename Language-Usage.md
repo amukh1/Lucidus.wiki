@@ -8,6 +8,10 @@ For variable length declarations use ``...``:
 ```c
 dec printf(fmt:char*, ...) -> int;
 ```
+Written in C:
+```c
+int printf(char* fmt, ...);
+```
 
 Defining a function:
 ```c
