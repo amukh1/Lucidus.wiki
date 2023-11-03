@@ -9,3 +9,15 @@ For variable length declarations use ``...``:
 dec printf(fmt:char*, ...) -> int;
 ```
 
+Defining a function:
+```c
+def name([param]:[type], [param]:[type],[...]) -> [type] {
+[statement]
+[...]
+}
+```
+```c
+def main() -> int {
+   return 0;
+}
+```
