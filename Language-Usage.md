@@ -49,6 +49,12 @@ printf("The quick brown %s jumped over the lazy %s %d times", "fox", "dog", 16);
 
 ## Types
 The 5 primitive types are ``int``, ``char``, ``bool``, ``float``, and ``void``.
+```c
+a:int;
+b:char;
+c:bool;
+d:float;
+e:void;
 User defined types are ``structs``.
 ```c
 struct [name] {
@@ -67,5 +73,10 @@ struct Car {
 
 You can use struct names as if they were any other type:
 ```c
-camaro:Car
+camaro:Car;
+```
+
+You can also specify a pointer type with a ``star``:
+```c
+camaro_p:Car*;
 ```
