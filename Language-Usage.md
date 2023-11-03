@@ -64,3 +64,8 @@ struct Car {
    miles: float
 };
 ```
+
+You can use struct names as if they were any other type:
+```c
+camaro:Car
+```
