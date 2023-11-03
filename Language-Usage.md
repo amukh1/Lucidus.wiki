@@ -25,3 +25,9 @@ def main() -> int {
    return 0;
 }
 ```
+Written in C:
+```c
+int main() {
+   return 0;
+}
+```
