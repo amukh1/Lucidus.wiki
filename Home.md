@@ -40,7 +40,8 @@ During compilation, the c standard libraries are linked with your code so the de
 dec main() -> int;
 def main() -> int {
     
-}```
+}
+```
 
 As you can see a big difference here over other common languages is that you **declare before you define** functions.
 
@@ -48,7 +49,8 @@ Now for the hello world part:
 (In the main function)
 ```c
 printf("Hello World!");
-return 0;```
+return 0;
+```
 
 Now lets run it. 
 
@@ -57,7 +59,9 @@ $ lucy test.luci test.ll```
 This compiles test.luci to an llvm ll file.
 Now to run it, we can use ``lli``:
 ```sh
-$ lli test.ll```
+$ lli test.ll
+```
 or ``clang``:
 ```sh
-$ clang test.ll -o test```
+$ clang test.ll -o test
+```
