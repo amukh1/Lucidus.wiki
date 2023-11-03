@@ -65,4 +65,5 @@ $ lli test.ll
 or ``clang``:
 ```sh
 $ clang test.ll -o test
+$ ./test
 ```
