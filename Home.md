@@ -55,7 +55,8 @@ return 0;
 Now lets run it. 
 
 ```sh
-$ lucy test.luci test.ll```
+$ lucy test.luci test.ll
+```
 This compiles test.luci to an llvm ll file.
 Now to run it, we can use ``lli``:
 ```sh
