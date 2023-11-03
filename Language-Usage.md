@@ -20,6 +20,7 @@ def name([param]:[type], [param]:[type],[...]) -> [type] {
 [...]
 }
 ```
+Ex.
 ```c
 def main() -> int {
    return 0;
@@ -31,3 +32,17 @@ int main() {
    return 0;
 }
 ```
+
+Calling a function:
+```c
+name([param]:[type], [param]:[type],[...])
+```
+Ex.
+```c
+printf("The quick brown %s jumped over the lazy %s %d times", "fox", "dog", 16);
+```
+In C:
+```c
+printf("The quick brown %s jumped over the lazy %s %d times", "fox", "dog", 16);
+```
+(Notice they are the same)
