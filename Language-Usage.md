@@ -55,6 +55,7 @@ b:char;
 c:bool;
 d:float;
 e:void;
+```
 User defined types are ``structs``.
 ```c
 struct [name] {
