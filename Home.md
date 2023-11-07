@@ -7,7 +7,7 @@ From Github:
 ```sh
 $ git clone https://github.com/amukh1/Lucidus ./Lucidus
 $ cd Lucidus
-$ chmod +x ./install.sh
+$ sudo apt install antlr4
 $ chmod +x ./compile.sh
 $ ./install.sh
 ```
