@@ -11,6 +11,7 @@ $ chmod +x ./install.sh
 $ chmod +x ./compile.sh
 $ ./install.sh
 ```
+> :warning: **LLVM**: Make sure to install LLVM first if you do not have it! (./llvm-install.sh)
 
 From APT:
 (not set up yet)
