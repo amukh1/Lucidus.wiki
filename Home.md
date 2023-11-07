@@ -5,18 +5,17 @@ Welcome to the Lucidus wiki!
 From Github:
 
 ```sh
-$ git clone https://github.com/amukh1/Lucidus ./build
-$ cd build
+$ git clone https://github.com/amukh1/Lucidus ./Lucidus
+$ cd Lucidus
 $ chmod +x ./install.sh
+$ chmod +x ./compile.sh
 $ ./install.sh
-$ chmod +x ./compile.sh ../run.sh
-$ cp ./lucy /usr/bin
 ```
 
 From APT:
 (not set up yet)
 ```sh
-$ sudo apt install luci
+$ sudo apt install lucy
 ```
 
 ## VSCODE Extention
