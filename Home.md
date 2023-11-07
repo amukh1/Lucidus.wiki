@@ -9,7 +9,7 @@ $ git clone https://github.com/amukh1/Lucidus ./Lucidus
 $ cd Lucidus
 $ sudo apt install antlr4
 $ chmod +x ./compile.sh
-$ ./install.sh
+$ cp ./lucy usr/local/bin
 ```
 > :warning: **LLVM**: Make sure to install LLVM first if you do not have it! (./llvm-install.sh)
 
