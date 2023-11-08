@@ -151,4 +151,20 @@ struct Car {
     model: char*,
     mileage: int,
     cost: int
-};```
+};
+```
+
+Structs can be treated as regular types.
+```c
+Camaro:Car;
+```
+
+You can access members of the struct with a dot notation.
+```c
+<struct>.<member>
+```
+```c
+Camaro.brand
+```
+
+Retriving a member of a function returns the ***pointer*** rather than the explicit value.
