@@ -134,3 +134,21 @@ printf("%d\n", *x);
 ```
 
 # High Level Constructs
+## Structures (Structs)
+A structure is a user defined type with members. You can define a structure like this.
+
+```c
+struct <name> {
+    <member>:<type>,
+    <...>
+}
+```
+
+As an example:
+```c
+struct Car {
+    make: char*,
+    model: char*,
+    mileage: int,
+    cost: int
+};```
