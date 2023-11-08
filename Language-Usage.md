@@ -168,3 +168,14 @@ Camaro.brand
 ```
 
 Retriving a member of a function returns the ***pointer*** rather than the explicit value.
+```c
+// incorrect
+*Camaro.brand = "Chevvy";
+// correct
+Camaro.brand = "Chevvy";
+
+// incorrect
+printf("%s\n", Camaro.brand);
+// correct
+printf("%s\n", *Camaro.brand);
+```
