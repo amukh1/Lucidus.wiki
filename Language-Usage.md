@@ -2,7 +2,7 @@
 
 Declaring a function:
 ```c
-dec [name]([param]:[type], [param]:[type],[...]) -> [type]; // First Parameter, type of first parameter, second parameter, type of second parameter, etc, return type
+dec <name>(<param>:<type>, <param>:<type>,<...>) -> <type>; // First Parameter, type of first parameter, second parameter, type of second parameter, etc, return type
 ```
 For variable length declarations use ``...``:
 ```c
@@ -15,9 +15,9 @@ int printf(char* fmt, ...);
 
 Defining a function:
 ```c
-def [name]([param]:[type], [param]:[type],[...]) -> [type] {
-[statement]
-[...]
+def <name>(<param>:<type>, <param>:<type>,<...>) -> <type> {
+<statement>
+<...>
 }
 ```
 Ex.
@@ -35,7 +35,7 @@ int main() {
 
 Calling a function:
 ```c
-[name]([param]:[type], [param]:[type],[...])
+<name>(<param>:<type>, <param>:<type>,<...>)
 ```
 Ex.
 ```c
@@ -59,8 +59,8 @@ e:void;
 User defined types are ``structs``.
 ```c
 struct <name> {
-   <member]:[type],
-   [...]
+   <member>:<type>,
+   <...>
 };
 ```
 Ex.
