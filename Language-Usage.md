@@ -113,6 +113,10 @@ This is also an expression.
 
 Writing a variables name loads the variable, instead of giving the pointer. When reassigning, the compiler expects a pointer.
 ```c
+<expr> = <expr>;
+``` 
+Notice <expr> (1) must be a pointer.
+```c
 x:int = 3;
 y:int* = ptr x;
 
