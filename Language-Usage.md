@@ -92,4 +92,38 @@ You can declare a variable with its type like this:
 To declare and define a variable with its type:
 ```c
 <name>:<type> = <expr>;
+```
+You can also declare and define a type using type inference:
+```c
+<name> := <expr>;
+```
 
+## Reassignment and Pointers
+Given an identifier, the pointer to that identifier is
+```c
+ptr <ID>
+```
+This an expression. 
+
+To de reference a pointer, 
+```c
+*<expr>
+```
+This is also an expression.
+
+Writing a variables name loads the variable, instead of giving the pointer. When reassigning, the compiler expects a pointer.
+```c
+x:int = 3;
+y:int* = ptr x;
+
+printf("%d\n", *x);
+(ptr x) = 4;
+printf("%d\n", *x);
+y = 5;
+printf("%d\n", *x);
+```
+```
+3
+4
+5
+```
