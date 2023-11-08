@@ -24,7 +24,7 @@ $ sudo apt install lucy
 
 **Or  just search up "Lucidus" in the extensions section**
 
-## Basic Usage
+## Example Usage
 
 Lets make hello world!
 
