@@ -58,8 +58,8 @@ e:void;
 ```
 User defined types are ``structs``.
 ```c
-struct [name] {
-   [member]:[type],
+struct <name> {
+   <member]:[type],
    [...]
 };
 ```
@@ -81,3 +81,15 @@ You can also specify a pointer type with a ``star``:
 ```c
 camaro_p:Car*;
 ```
+
+## Variables
+
+You can declare a variable with its type like this:
+```c
+<name>:<type>;
+```
+
+To declare and define a variable with its type:
+```c
+<name>:<type> = <expr>;
+
