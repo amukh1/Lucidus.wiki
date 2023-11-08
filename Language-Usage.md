@@ -1,3 +1,4 @@
+# Basic Usage
 ## Functions
 
 Declaring a function:
